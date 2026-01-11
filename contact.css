@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+:root {
+  /* ### Primary */
+  --Greenlighter: hsl(148, 38%, 91%);
+  --Greenmedium: hsl(169, 82%, 27%);
+  --Red: hsl(0, 66%, 54%);
+  /* ### Neutral */
+  --White: hsl(0, 0%, 100%);
+  --Greymedium: hsl(186, 15%, 59%);
+  --Greydarker: hsl(187, 24%, 22%);
+  /* ### Body Copy */
+  --Fontsizelabels: 1rem;
+  /* ### Font */
+  --Family: [Karla](https: //fonts.google.com/specimen/Karla);
+  --Weights: 400, 700;
+}
+
+body {
+  background-color: var(--Greenlighter);
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  height: 100vh;
+  margin-top: 1.25rem;
+  font-family: 'karla', sans-serif;
+}
+
+label {
+  font-size: var(--Fontsizelabels);
+  color: var(--Greydarker);
+}
+
+.contact {
+  width: 46.125rem;
+  background-color: var(--White);
+  padding: 2.5rem;
+  margin: 1.875rem;
+  margin-left: 0;
+  border-radius: 0.625rem;
+  padding-left: 2.5rem;
+}
+
+.name {
+  display: flex;
+  width: 100%;
+  gap: 1.25rem;
+  margin-top: 1.7rem;
+}
+
+.names {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+.names #first-name {
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border-color: var(--Greymedium);
+}
+
+.names #first-name:hover {
+  border: 1px solid var(--Greenmedium);
+  border-color: var(--Greenmedium);
+}
+.names #last-name {
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border-color: var(--Greymedium);
+}
+.names #last-name:hover {
+  border: 1px solid var(--Greenmedium);
+  border-color: var(--Greenmedium);
+}
+.names label {
+  font-size: var(--Fontsizelabels);
+}
+
+.email {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.2rem;
+  gap: 0.625rem;
+}
+.email #email {
+  padding: 1rem;
+  border-radius: 0.4rem;
+  border-color: var(--Greymedium);
+}
+
+.query-type {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1.4rem;
+  border: none;
+  padding-left: 0;
+}
+.query-type .sup {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.enq {
+  border: 1px solid var(--Greymedium);
+  padding: 1rem;
+  border-radius: 0.4rem;
+  width: 100%;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin-top: 1.7rem;
+}
+
+.message #message {
+  padding: 2.4rem;
+  border-radius: 0.4rem;
+  width: 100%;
+  border-color: var(--Greymedium);
+}
+
+.checkbox {
+  display: flex;
+  gap: 0.625rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.submit #submit {
+  padding: 1.2rem;
+  border-radius: 0.4rem;
+  width: 100%;
+  background-color: var(--Greenmedium);
+  color: white;
+  border: none;
+  margin-top: 1rem;
+}
+ 
+@media only screen and (max-width: 600px){
+  .contact {
+  min-width: 200px;
+  background-color: var(--White);
+  padding: 2.5rem;
+  margin: 1.875rem;
+  margin-left: 0;
+  border-radius: 0.625rem;
+  padding-left: 2.5rem;
+}
+
+  .name {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 1.25rem;
+  margin-top: 1.7rem;
+}
+
+.query-type .sup {
+  display: flex;
+  gap: 0.625rem;
+  flex-direction: column;
+}
+} 
+
+.error {
+  border: 1px solid var(--Red) !important;
+  border-color: var(--Red) !important;
+}
+
+.success {
+  border: 1px solid var(--Greenmedium) !important;
+}
+.hidden {
+  display: none !important;
+  color: red !important;
+}
+.paragraph {
+  color: var(--Red) !important;
+}
+
+.toast {
+    position: fixed;
+    top: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--Greydarker); 
+    color: var(--White);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+    min-width: 350px;
+    transition: all 0.5s ease;
+    opacity: 1;
+    visibility: visible;
+}
+
+.toast.hidden {
+    top: -100px; 
+    opacity: 0;
+    visibility: hidden;
+}
+
+.toast-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.text-group h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.text-group p {
+    font-size: 0.9rem;
+    color: var(--Greenlighter);
+    margin: 0;
+} 
+
+.check {
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+.enq:has(input[type="radio"]:checked) {
+  background-color: var(--Greenlighter) !important;
+  border: 1px solid var(--Greenmedium) !important;
+  border-color: var(--Greenmedium) !important;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--Greenmedium);
+}

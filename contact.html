@@ -1,0 +1,77 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="contact.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="contact">
+        <form id="form" method="post" novalidate>
+            <h1>Contact Us</h1>
+            <div class="name">
+                <div class="names">
+                    <label for="first-name">First Name <span class="required">*</span> </label>
+                    <input type="text" id="first-name" required>
+                    <p id="first-name-paragraph" class="hidden paragraph">This field is required</p>
+                </div>
+                <div class="names">
+                    <label for="last-name">Last Name <span class="required">*</span> </label>
+                    <input type="text" id="last-name" required>
+                    <p id="last-name-paragraph" class="hidden paragraph">This field is required</p>
+                </div>
+
+            </div>
+            <div class="email">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+                <p id="email-paragraph" class="hidden paragraph">Please Enter a Valid Email address</p>
+            </div>
+            <fieldset class="query-type">
+                <legend>Query Type <span class="required">*</span></legend>
+                <div class="sup">
+                    <div class="enq">
+                        <input type="radio" id="generalenquiry" name="querytype" value="general" required>
+                        <label for="generalenquiry">General Enquiry</label>
+                    </div>
+                    <div class="enq">
+                        <input type="radio" id="support-request" name="querytype" value="support" required>
+                        <label for="support-request">Support Request</label>
+                    </div>
+                </div>
+                <p id="query-error" class="hidden paragraph">Please select a query type</p>
+            </fieldset>
+            <div class="message">
+                <label for="message">Message <span class="required">*</span> </label>
+                <textarea name="text" id="message" required></textarea>
+                <p id="message-paragraph" class="hidden paragraph">This field is required</p>
+            </div>
+            <div class="checkbox">
+                <input type="checkbox" id="consent" required>
+                <label for="consent">I consent to being contacted by the team <span class="required">*</span> </label>
+            </div>
+            <p id="checkbox-paragraph" class="hidden paragraph">To submit this form please consent to being contacted
+            </p>
+            <div class="submit">
+                <input type="submit" id="submit">
+            </div>
+            <div id="success-toast" class="toast hidden">
+                <div class="toast-content">
+                    <span class="material-symbols-rounded check">check</span>
+                    <div class="text-group">
+                        <h3>Message Sent!</h3>
+                        <p>Thanks for completing the form. We'll be in touch soon!</p>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </form>
+    </div>
+    <script src="contact.js"></script>
+</body>
+
+</html>
